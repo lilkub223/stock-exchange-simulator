@@ -25,5 +25,3 @@ javac -d out $(find src -name "*.java")
 java -cp out prices.Main
 ```
 
-## Notes
-This project was created for a university course. If you plan to make the repository public, review your course policy and remove any instructor-provided materials if required.
